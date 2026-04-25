@@ -1,0 +1,37 @@
+export default function TutulWebsite() {
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white p-6 flex items-center justify-center">
+      <div className="max-w-3xl w-full bg-white rounded-3xl shadow-xl p-8 text-center">
+        <h1 className="text-5xl font-bold mb-4">TUTUL</h1>
+        <p className="text-xl mb-6">Student</p>
+
+        <div className="grid md:grid-cols-3 gap-6 mt-8">
+          <div className="p-6 rounded-2xl shadow bg-gray-50">
+            <h2 className="text-2xl font-semibold mb-3">About Me</h2>
+            <p>I am Tutul, a student learning and growing every day.</p>
+          </div>
+
+          <div className="p-6 rounded-2xl shadow bg-gray-50">
+            <h2 className="text-2xl font-semibold mb-3">My Goal</h2>
+            <p>Building my future through education and hard work.</p>
+          </div>
+
+          <div className="p-6 rounded-2xl shadow bg-gray-50">
+            <h2 className="text-2xl font-semibold mb-3">Connect</h2>
+            <a
+              href="https://www.facebook.com/share/1Fm9u9ub5J/"
+              target="_blank"
+              className="inline-block mt-3 px-5 py-3 rounded-2xl shadow text-lg font-medium"
+            >
+              Facebook Profile
+            </a>
+          </div>
+        </div>
+
+        <div className="mt-10 text-sm opacity-70">
+          © 2026 Tutul Personal Website
+        </div>
+      </div>
+    </div>
+  )
+}
